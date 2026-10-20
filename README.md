@@ -19,7 +19,7 @@ The initial SDK release targets the following components:
   - [AsyncFlow](https://github.com/radical-cybertools/radical.asyncflow) —
     asynchronous workflow layer
   - Rootstock — interchangeable containerized AI models
-  - [Seekrflow](https://github.com/seekrcentral/seekrflow) — 
+  - [Seekrflow](https://github.com/seekrcentral/seekrflow) —
     biomolecular rate-constant estimation
   - [QuAcc](https://github.com/Quantum-Accelerators/quacc) — quantum
     chemistry workflow recipes
@@ -84,3 +84,4 @@ Chicago, Princeton University, UC San Diego).
 
   - Repo: https://github.com/radical-collaboration/DeepDriveSim
   - Docs: https://radical-collaboration.github.io/DeepDriveSim/
+
