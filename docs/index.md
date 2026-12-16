@@ -43,7 +43,8 @@ the SDK components. The conda package is the complete set:
 $ conda install -c conda-forge sinapse-sdk
 ```
 
-It pulls every component plus `flux-core` for RHAPSODY's Flux backend.
+It pulls every component plus `flux-core` for PsiJ's Flux executor,
+which ORBIT can submit jobs through.
 It installs on Linux (x86_64 and aarch64) with Python 3.11 or newer,
 the floor set by its conda-only dependencies. The Dragon backend for
 RHAPSODY is PyPI-only: `pip install dragonhpc` into that conda
@@ -57,8 +58,7 @@ $ pip install sinapse-sdk
 
 ```{note}
 Seekrflow (depends on SEEKR and OpenMM) and Flux are conda-only, so the
-pip install lacks Seekrflow and RHAPSODY's Flux backend. The pip package
-requires Python 3.9 or newer.
+pip install lacks both. The pip package requires Python 3.11 or newer.
 ```
 
 Each component can also be installed on its own; see the package links
@@ -78,6 +78,12 @@ components:
 - AsyncFlow:
   [repository](https://github.com/radical-cybertools/radical.asyncflow),
   [documentation](https://radicalasyncflow.readthedocs.io/)
+- ORBIT:
+  [repository](https://github.com/radical-cybertools/radical.orbit),
+  [documentation](https://radicalorbit.readthedocs.io/)
+- AuCaM:
+  [repository](https://github.com/radical-cybertools/aucam),
+  [documentation](https://github.com/radical-cybertools/aucam/tree/main/docs)
 - DeepDriveSim (Deep learning-driven Adaptive Simulations):
   [repository](https://github.com/radical-collaboration/DeepDriveSim),
   [documentation](https://radical-collaboration.github.io/DeepDriveSim/)
