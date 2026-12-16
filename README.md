@@ -11,15 +11,19 @@ between the components.
 
 ## Components
 
-The initial SDK release targets the following components:
+The SDK comprises the following components:
 
   - [RHAPSODY](https://github.com/radical-cybertools/rhapsody) —
     unified AI+HPC runtime supporting services alongside tasks
-    (extends RADICAL-Pilot)
   - [AsyncFlow](https://github.com/radical-cybertools/radical.asyncflow) —
     asynchronous workflow layer
+  - [ORBIT](https://github.com/radical-cybertools/radical.orbit) —
+    connects applications and workflows with remote HPC resources
+  - [AuCaM](https://github.com/radical-cybertools/aucam) —
+    campaign manager: runs many workflows toward one goal within one
+    budget
   - Rootstock — interchangeable containerized AI models
-  - [Seekrflow](https://github.com/seekrcentral/seekrflow) — 
+  - [Seekrflow](https://github.com/seekrcentral/seekrflow) —
     biomolecular rate-constant estimation
   - [QuAcc](https://github.com/Quantum-Accelerators/quacc) — quantum
     chemistry workflow recipes
@@ -47,7 +51,8 @@ SDK components. The conda package is the complete set:
 conda install -c conda-forge sinapse-sdk
 ```
 
-It pulls every component plus `flux-core` for RHAPSODY's Flux backend.
+It pulls every component plus `flux-core` for PsiJ's Flux executor,
+which ORBIT can submit jobs through.
 It installs on Linux (x86_64 and aarch64) with Python 3.11 or newer,
 the floor set by its conda-only dependencies. The Dragon backend for
 RHAPSODY is PyPI-only: `pip install dragonhpc` into that conda
@@ -60,8 +65,7 @@ pip install sinapse-sdk
 ```
 
 Seekrflow (depends on SEEKR and OpenMM) and Flux are conda-only, so the
-pip install lacks Seekrflow and RHAPSODY's Flux backend. The pip package
-requires Python 3.9 or newer.
+pip install lacks both. The pip package requires Python 3.11 or newer.
 
 Each component can also be installed on its own; see the package links
 under [Components](docs/components.md). Spack packaging is planned.
@@ -93,6 +97,18 @@ Chicago, Princeton University, UC San Diego).
   - Docs: https://radical-cybertools.github.io/rhapsody/
   - Pypi: https://pypi.org/project/rhapsody-py/
 
+### ORBIT
+
+  - Repo: https://github.com/radical-cybertools/radical.orbit
+  - Docs: https://radicalorbit.readthedocs.io/
+  - Pypi: https://pypi.org/project/radical.orbit/
+
+### AuCaM
+
+  - Repo: https://github.com/radical-cybertools/aucam
+  - Docs: https://github.com/radical-cybertools/aucam/tree/main/docs
+  - Pypi: https://pypi.org/project/aucam/
+
 ### Seekrflow
 
   - Repo: https://github.com/seekrcentral/seekrflow
@@ -103,3 +119,4 @@ Chicago, Princeton University, UC San Diego).
 
   - Repo: https://github.com/radical-collaboration/DeepDriveSim
   - Docs: https://radical-collaboration.github.io/DeepDriveSim/
+
